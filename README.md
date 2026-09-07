@@ -1,3 +1,7 @@
+**🔴 Live Demo:** https://plasticscan-bd.streamlit.app/ (free-tier hosting — may take ~30s to wake up on first load)
+
+---
+
 # ♻️ PlasticScan BD
 
 **AI-powered plastic-waste detection & community reward system for rural Bangladesh**, built for **Climate Camp 2026** (#GenerationRestoration).
